@@ -16,10 +16,9 @@
 
 ### 📱 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.ico?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssefshahat/)  
-[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.ico?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YuShahat)
-
 📬 **Email:** youssefshahat8@gmail.com
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssefshahat/)
 
 ---
 
