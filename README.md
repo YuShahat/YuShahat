@@ -7,7 +7,7 @@
 
 ### 🧠 About Me
 
-* 💼 Software Engineer at Micro engineering (MEEG) working on autonomous vehicles data classification & LIDAR systems.
+* 💼 Software Engineer at Micro engineering (MEEG) .
 * ⚡ Strong hands-on experience in **C/C++, Python, Linux Scripting, and Data Structures**.
 * 🧪 Certified in **ISTQB Foundation Level** with solid background in Manual QA & Software Testing.
 
