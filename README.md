@@ -12,6 +12,15 @@
 * ⚡ Strong hands-on experience in **C/C++, Python, Linux Scripting, and Data Structures**.
 * 🧪 Certified in **ISTQB Foundation Level** with solid background in Manual QA & Software Testing.
 
+
+
+### 📱 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.ico?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssefshahat/)  
+[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.ico?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YuShahat)
+
+📬 **Email:** youssefshahat8@gmail.com
+
 ---
 
 ### 🛠️ Languages & Tools
@@ -23,10 +32,3 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-
-### 📱 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.ico?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssefshahat/)  
-[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.ico?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YuShahat)
-
-📬 **Email:** youssefshahat8@gmail.com
