@@ -29,3 +29,4 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
+“Code is not just lines — it's your way to impact the world.”
