@@ -1,7 +1,7 @@
 
 # 👋 Hey there, I'm Youssef Shahat
 
-💻 **Software Engineer & Embedded Systems Developer**  
+💻 **Telecommunications & Network Automation Engineer**  
 
 ---
 
@@ -22,7 +22,7 @@
 
 ### 🛠️ Languages & Tools
 
-<p align="left">   <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git" /> </p>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git" /> </p>
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
