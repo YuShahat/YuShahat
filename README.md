@@ -17,7 +17,6 @@
 
 * 📧 **Email:** [youssefshahat8@gmail.com](mailto:youssefshahat8@gmail.com)
 * 💼 **LinkedIn:** [linkedin.com/in/youssefshahat](https://www.linkedin.com/in/youssefshahat/)
-* 🐙 **GitHub:** [github.com/YuShahat](https://github.com/YuShahat)
 ---
 
 ### 🛠️ Languages & Tools
