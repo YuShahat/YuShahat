@@ -7,9 +7,9 @@
 
 ### 🧠 About Me
 
-* 💼 Software Engineer at Micro engineering (MEEG) .
-* ⚡ Strong hands-on experience in **C/C++, Python, Linux Scripting, and Data Structures**.
-* 🧪 Certified in **ISTQB Foundation Level** with solid background in Manual QA & Software Testing.
+* 💼 Former Software Engineer at Micro engineering (MEEG).
+* 📡 Currently enrolled in M-NOVA Program at NTI (Mobile Network Planning, Optimization, Virtualization & Automation).
+* ⚡ Focused on RF Planning & Optimization, Python Network Automation, and Network Performance Analysis.
 
 
 
@@ -22,7 +22,7 @@
 
 ### 🛠️ Languages & Tools
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+<p align="left">   <img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git" /> </p>
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
